@@ -1,0 +1,25 @@
+
+    body{
+        color: aqua;
+    }
+    .car-card{
+      color: antiquewhite;
+    }
+    .category-btn.active {
+      border-bottom: 3px solid #e58210;
+      color: #3b82f6;
+      font-weight: 600;
+    }
+    .car-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgba(59, 130, 246, 0.3), 0 10px 10px -5px rgba(59, 130, 246, 0.2);
+    }
+    .car-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .car-image {
+      transition: transform 0.3s ease;
+    }
+    .car-image:hover {
+      transform: scale(1.05);
+    }
